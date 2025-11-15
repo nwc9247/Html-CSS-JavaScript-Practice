@@ -1,0 +1,203 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f2f2f2;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* RESUME FLEX LAYOUT */
+.resume {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+    background-color: #fff;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.sideBar-info {
+
+    padding: 20px;
+}
+
+/* PROFILE / SIDEBAR */
+.profile {
+    box-shadow: 0px 5px 15px rgb(53, 50, 50);
+    flex: 0 0 30%;
+    background-color: #1a1a1a;
+    color: #fff;
+    position: relative;
+    /* optional if using absolute method later */
+
+}
+
+/* PROFILE IMAGE FULL WIDTH */
+.profile .image {
+    width: 100%;
+    height: 290px;
+    /* set a fixed height for the banner effect */
+    overflow: hidden;
+    position: relative;
+    bottom: 2px;
+    margin-bottom: 20px;
+    /* border-radius: 10px 10px 0 0; */
+    /* optional rounded top corners */
+}
+
+/* PROFILE IMAGE */
+.profile .image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* ensures full cover without stretching */
+    display: block;
+}
+
+/* IMAGE OVERLAY TEXT */
+.profile .image .overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 10px 20px;
+    color: #fff;
+    background: rgba(0, 0, 0, 0.4);
+    /* semi-transparent for readability */
+}
+
+.profile .image .overlay h2 {
+    margin: 0;
+}
+
+
+/* PROFILE INFO */
+.profile .info ul {
+    list-style: none;
+}
+
+.profile .info li {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.profile .info li i {
+    width: 25px;
+    margin-right: 10px;
+    color: #18b99a;
+}
+
+/* SKILLS & LANGUAGES */
+.profile h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+    border-bottom: 1px solid #555;
+    padding-bottom: 5px;
+}
+
+.skills-info p,
+.languages p {
+    margin: 8px 0;
+}
+
+/* PROGRESS BARS */
+.progress-bar {
+    background: #555;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 9px;
+    margin-bottom: 15px;
+}
+
+.progress-bar .progress {
+    height: 100%;
+    background-color: #18b99a;
+    border-radius: 10px;
+}
+
+/* QUALIFICATIONS / MAIN CONTENT */
+.qualifications {
+    flex: 1;
+    padding: 20px;
+    box-shadow: 0px 5px 15px rgb(53, 50, 50);
+
+}
+
+/* TITLES */
+.title h2 {
+    margin-bottom: 15px;
+    color: #18b99a;
+    border-bottom: 2px solid #18b99a;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* WORK & EDUCATION */
+.work,
+.academies {
+    margin-bottom: 25px;
+}
+
+.work h3,
+.academies h3 {
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.dates {
+    font-size: 14px;
+    font-weight: 600;
+    color: #0c704f;
+    margin-bottom: 10px;
+}
+
+.dates span {
+    padding: 2px 8px;
+    border-radius: 4px;
+    color: #fff;
+    font-size: 12px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #1a1a1a;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 20px;
+}
+
+footer a {
+    color: #fff;
+    margin: 0 8px;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+footer a:hover {
+    color: #18b99a;
+}
+
+/* RESPONSIVE */
+@media(max-width: 900px) {
+    .resume {
+        flex-direction: column;
+    }
+
+    .profile {
+        flex: 1 0 100%;
+    }
+
+    .qualifications {
+        flex: 1 0 100%;
+    }
+}

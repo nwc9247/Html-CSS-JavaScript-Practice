@@ -1,0 +1,245 @@
+/*  GLOBAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/*  MAIN RESUME LAYOUT */
+.resume {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 40px auto;
+    background-color: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+/*  SIDEBAR PROFILE */
+.profile {
+    flex: 0 0 30%;
+    background-color: #1a1a1a;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    box-shadow: inset 0 0 10px rgba(255, 255, 255, 0.05);
+}
+
+/*  PROFILE IMAGE */
+.profile .image {
+    width: 100%;
+    height: 290px;
+    position: relative;
+    overflow: hidden;
+}
+
+.profile .image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.profile .image::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.9));
+}
+
+/*  PROFILE OVERLAY TEXT */
+.profile .overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    padding: 15px 20px;
+    z-index: 2;
+}
+
+.profile .overlay h2 {
+    font-size: 22px;
+    margin-bottom: 4px;
+}
+
+.profile .overlay p {
+    font-size: 14px;
+    color: #dcdcdc;
+}
+
+/* SIDEBAR INFO */
+.sideBar-info {
+    padding: 25px;
+}
+
+.sideBar-info>div {
+    margin-bottom: 30px;
+}
+
+/*  CONTACT INFO */
+.info ul {
+    list-style: none;
+}
+
+.info li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+.info li i {
+    color: #18b99a;
+    width: 25px;
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+.info a {
+    color: #fff;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.info a:hover {
+    color: #18b99a;
+}
+
+/*  SKILLS & LANGUAGES */
+.profile h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #444;
+    padding-bottom: 5px;
+}
+
+.skills-info p,
+.languages p {
+    margin: 8px 0;
+}
+
+/*  PROGRESS BARS */
+.progress-bar {
+    background: #555;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 9px;
+    margin-bottom: 12px;
+}
+
+.progress {
+    height: 100%;
+    background-color: #18b99a;
+    border-radius: 10px;
+}
+
+/*  MAIN QUALIFICATIONS */
+.qualifications {
+    flex: 1;
+    padding: 30px;
+    background-color: #fff;
+}
+
+/*  TITLES */
+.title h2 {
+    color: #18b99a;
+    font-size: 22px;
+    border-bottom: 2px solid #18b99a;
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
+
+/*  WORK & EDUCATION */
+.work,
+.academies {
+    margin-bottom: 30px;
+}
+
+.work h3,
+.academies h3 {
+    color: #222;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.dates {
+    font-size: 14px;
+    font-weight: 600;
+    color: #0c704f;
+    margin-bottom: 10px;
+}
+
+.current {
+    background-color: #18b99a;
+    color: #fff;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+/* 📱 RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+    .resume {
+        flex-direction: column;
+    }
+
+    .profile {
+        flex: 1 0 100%;
+    }
+
+    .qualifications {
+        flex: 1 0 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .profile .overlay {
+        text-align: center;
+    }
+
+    .info li {
+        justify-content: center;
+    }
+
+    .profile h3,
+    .skills-info p,
+    .languages p {
+        text-align: center;
+    }
+}
+
+/* 🦶 FOOTER */
+footer {
+    background-color: #1a1a1a;
+    color: #fff;
+    text-align: center;
+    padding: 25px 10px;
+    margin-top: 20px;
+}
+
+footer a {
+    color: #fff;
+    margin: 0 8px;
+    text-decoration: none;
+    font-size: 20px;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+footer a:hover {
+    color: #18b99a;
+    transform: translateY(-3px);
+}
